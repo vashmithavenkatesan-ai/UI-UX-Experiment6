@@ -1,10 +1,8 @@
 # Lab-Exercise-6
 
-**NAME: ARTHI S**
+**NAME: Vashmitha V**
 
-**REGISTER NUMBER: 212225220011**
-
-**DATE: 05/09/2026**
+**REGISTER NUMBER: 212225240180**
 
 **Case Study: Zomato Food Delivery Application**
 
